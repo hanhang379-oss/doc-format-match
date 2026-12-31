@@ -2,6 +2,16 @@
 
 按一份范文（PDF）的版式，把 Word 文稿重新排成同样格式的 PDF；也提供把论文 PDF 转成保留表格与图片的 Word 的参考脚本。
 
+## 作为 Skill 使用
+
+仓库根目录的 `SKILL.md` 是标准 Agent Skill 格式。以 Claude Code 为例：
+
+```
+git clone https://github.com/hanhang379-oss/doc-format-match.git ~/.claude/skills/doc-format-match
+```
+
+之后对它说"按这份范文的格式排版"或"把这个 PDF 转成 Word"，就会按 SKILL.md 的流程处理。
+
 ## 目录结构
 
 ```
@@ -14,6 +24,7 @@ doc-format-match/
 │   ├── inspect_pdf.py              # 量范文版式
 │   ├── docx_to_pdf_like_sample.py  # Word → 范文格式 PDF
 │   └── pdf_to_docx_reference.py    # PDF → Word 参考
+├── SKILL.md                        # Agent skill 说明（Claude Code 等可直接加载）
 ├── README.md
 └── LICENSE
 ```
