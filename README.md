@@ -2,6 +2,24 @@
 
 按一份范文（PDF）的版式，把 Word 文稿重新排成同样格式的 PDF；也提供把论文 PDF 转成保留表格与图片的 Word 的参考脚本。
 
+## 目录结构
+
+```
+doc-format-match/
+├── fonts/                          # 排版用字体（与 scripts/ 同级，在仓库根目录）
+│   ├── LiberationSerif-*.ttf       # 替代 Times New Roman
+│   ├── NotoSerifSC*.otf            # 替代宋体
+│   └── README.txt                  # 字体许可说明
+├── scripts/
+│   ├── inspect_pdf.py              # 量范文版式
+│   ├── docx_to_pdf_like_sample.py  # Word → 范文格式 PDF
+│   └── pdf_to_docx_reference.py    # PDF → Word 参考
+├── README.md
+└── LICENSE
+```
+
+请在仓库根目录运行下面的命令，`font_paths=['fonts']` 才能找到字体。
+
 ## 依赖
 
 ```bash
